@@ -2,6 +2,10 @@
 
 ## vNext
 
+### Security
+
+- Require MongoDB driver 7.8.0 or later in the 7.x series to address CVE-2026-126837.
+
 ## v1.2.0
 
 ### Changed
