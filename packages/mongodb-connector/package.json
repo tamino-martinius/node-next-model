@@ -46,7 +46,7 @@
     "prepack": "pnpm build"
   },
   "dependencies": {
-    "mongodb": "^7.3.0"
+    "mongodb": "^7.8.0"
   },
   "peerDependencies": {
     "@next-model/core": "^1.1.1"
