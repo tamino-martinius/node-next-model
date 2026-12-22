@@ -2,6 +2,10 @@
 
 ## vNext
 
+### Security
+
+- Update the `mysql2` development/test driver to `^3.25.0` (CVE-2026-139877; GHSA-f763-mv98-7rv9). Applications supplying the driver must update their own dependency.
+
 ## v1.2.2
 
 ### Security

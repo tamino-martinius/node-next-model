@@ -45,7 +45,7 @@
     "prepack": "pnpm build"
   },
   "dependencies": {
-    "mysql2": "^3.22.5"
+    "mysql2": "^3.25.0"
   },
   "peerDependencies": {
     "@next-model/core": "^1.1.1"
