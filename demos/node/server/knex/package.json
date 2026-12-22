@@ -18,7 +18,7 @@
     "@next-model/core": "workspace:*",
     "@next-model/knex-connector": "workspace:*",
     "knex": "^3.2.10",
-    "mysql2": "^3.22.5",
+    "mysql2": "^3.25.0",
     "pg": "^8.21.0",
     "sqlite3": "^6.0.1"
   },

@@ -2,6 +2,10 @@
 
 ## vNext
 
+### Security
+
+- Raise `mysql2` to `^3.25.0` (CVE-2026-139877; GHSA-f763-mv98-7rv9).
+
 ## v1.2.0
 
 ### Changed
